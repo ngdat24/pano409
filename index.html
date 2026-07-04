@@ -1,1 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>409</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body, #panorama {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000; /* Nền đen để bù vào phần trần/sàn bị thiếu */
+        }
+    </style>
+</head>
+<body>
 
+    <div id="panorama"></div>
+
+    <script>
+        pannellum.viewer('panorama', {
+            "type": "equirectangular",
+            "panorama": "pano_final.png", // Tên file ảnh của bạn
+            "autoLoad": true,
+            "title": "409",
+            "author": "Ngdatttttt",
+            "hfov": 100, // Góc nhìn (độ zoom) ban đầu, bạn có thể chỉnh từ 90-110 cho vừa mắt
+            "vaov": 60,  // Giới hạn góc nhìn dọc (vì ảnh pano điện thoại hơi dẹt, để 60-70 sẽ không bị méo ảnh khi ngước lên/xuống)
+            
+            /* Nếu tí nữa bạn muốn tìm tọa độ đặt điểm tương tác (Hotspot), hãy đổi thành true */
+            "hotSpotDebug": false 
+        });
+    </script>
+
+</body>
+</html>
